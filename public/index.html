@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Checker</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        }
+        input {
+            width: 88%;
+            padding: 10px;
+            border: 1px solid #666;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+        button {
+            width: 95%;
+            padding: 12px;
+            background: #4f46e5;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #4338ca;
+        }
+        .weather-box {
+            margin-top: 20px;
+        }
+        img {
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>🌤 Weather Checker</h2>
+        <input id="city" placeholder="Enter city name..." />
+        <button onclick="checkWeather()">Check Weather</button>
+
+        <div class="weather-box" id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
